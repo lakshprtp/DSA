@@ -5,7 +5,7 @@ public:
         int ans=0;
         for (int right=0;right<nums.size();right++){
             if (nums[right]!=val){
-                swap(nums[right],nums[left]);
+                nums[left]=nums[right];
                 left++;
                 ans++;
             }
